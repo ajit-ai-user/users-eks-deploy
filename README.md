@@ -16,7 +16,7 @@ Browser -> AWS load balancer (port 80) -> users-ui pod (nginx)
             /api/*   -> users-api-svc:8080 -> users-api pod (Spring Boot)
 ```
 
-Open `docs/architecture.html` in a browser for the full diagram.
+Diagrams: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) (drawn on GitHub) and the [full HTML diagram](https://ajit-ai-user.github.io/users-eks-deploy/docs/architecture.html).
 
 ## What is in this repo
 
