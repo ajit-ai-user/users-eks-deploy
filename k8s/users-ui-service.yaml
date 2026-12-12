@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: users-ui-svc
+spec:
+  type: LoadBalancer
+  selector:
+    app: users-ui
+  ports:
+  - port: 80
+    targetPort: 80
